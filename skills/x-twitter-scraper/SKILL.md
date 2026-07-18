@@ -1,7 +1,7 @@
 # X/Twitter 数据技能
 
 ## 描述
-使用 Xquik 获取 X/Twitter 数据的 API 技能，适合需要推文搜索、用户资料查询、粉丝导出、媒体下载、账号监控、Webhook 和 MCP 工作流的代理。
+使用 Xquik 获取 X/Twitter 数据的 API 技能，适合需要推文搜索、用户资料查询、批量提取、媒体下载、账号监控、Webhook 和 MCP 工作流的代理。
 
 ## 类别
 研究与分析
@@ -19,7 +19,7 @@ X/Twitter, 推文搜索, 用户查询, 粉丝导出, 媒体下载, MCP, Webhook,
 - 使用官方 SDK 构建 X/Twitter 数据集成
 
 ## 前置要求
-- Xquik API Key
+- Xquik 账号或 API Key
 - 基础 HTTP API 使用经验
 - 对公开 X/Twitter 数据和隐私边界的理解
 
@@ -43,7 +43,7 @@ curl "https://xquik.com/api/v1/x/users/openai" \
 ```
 
 ### MCP 示例
-在支持远程 MCP 的代理中配置 `https://xquik.com/mcp`，然后让 `xquik` 工具执行异步函数：
+在支持远程 MCP 的代理中配置 `https://xquik.com/mcp`，优先使用 OAuth 2.1 登录。先用 `explore` 查找端点，再让 `xquik` 工具执行异步函数：
 
 ```javascript
 async () => xquik.request('/api/v1/x/tweets/search', {
@@ -54,6 +54,7 @@ async () => xquik.request('/api/v1/x/tweets/search', {
 ## 配置选项
 
 ### 主要能力
+- 126 个 REST 操作和 23 个批量提取工具
 - 推文搜索和推文详情
 - 用户资料、用户推文、用户媒体、点赞和提及
 - 粉丝、关注、认证粉丝和共同关注检查
@@ -65,7 +66,7 @@ async () => xquik.request('/api/v1/x/tweets/search', {
 ### 集成方式
 - REST API: 使用 Xquik 的 `/api/v1` 路由
 - MCP Server: `https://xquik.com/mcp`
-- 官方 SDK: TypeScript、Python、Go、Ruby、Java、Kotlin、C#、PHP
+- 官方 SDK: 10 种语言和工具链
 - 技能仓库: https://github.com/Xquik-dev/x-twitter-scraper
 
 ## 输出格式
@@ -99,3 +100,5 @@ MIT License
 
 ## 贡献者
 Xquik
+
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
