@@ -39,8 +39,6 @@
 
 ```bash
 # 必需软件
-- Node.js 18+
-- npm 或 yarn 或 pnpm
 - Git
 - 代码编辑器 (推荐 VS Code)
 
@@ -63,21 +61,15 @@ git clone https://github.com/YOUR_USERNAME/claude-skills-hub.git
 cd claude-skills-hub
 ```
 
-3. **安装依赖**
-```bash
-npm install
-# 或
-yarn install
-```
-
-4. **配置上游仓库**
+3. **配置上游仓库**
 ```bash
 git remote add upstream https://github.com/CavinHuang/claude-skills-hub.git
 ```
 
-5. **启动开发服务器**
+4. **验证文档仓库**
 ```bash
-npm run dev
+find skills -name SKILL.md -print
+git diff --check
 ```
 
 ## 🔄 贡献流程
@@ -114,10 +106,9 @@ git checkout -b fix/issue-number
 
 3. **开发和测试**
 ```bash
-# 进行开发工作
-npm run test          # 运行测试
-npm run lint          # 代码检查
-npm run build        # 构建验证
+# 检查技能文件和提交格式
+find skills -name SKILL.md -print
+git diff --check
 ```
 
 4. **提交更改**
@@ -218,7 +209,8 @@ skill-name/
 
 ```bash
 # 创建新技能
-npm run create-skill <skill-name>
+mkdir -p skills/<skill-name>
+touch skills/<skill-name>/SKILL.md
 cd skills/<skill-name>
 ```
 

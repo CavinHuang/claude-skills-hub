@@ -56,7 +56,7 @@ Claude Skills Hub es una plataforma de código abierto para compartir habilidade
 
 | Métrica | Estado Actual | Descripción |
 |----------|---------------|-------------|
-| 📋 Número de Habilidades | 3 ejemplos | Documentos comerciales, componentes UI, generador de código |
+| 📋 Número de Habilidades | 4 ejemplos | Documentos comerciales, componentes UI, generador de código, datos X/Twitter |
 | 📂 Categorías de Habilidades | 8 categorías | Desarrollo, diseño, negocios, etc. |
 | 📚 Documentación Completada | Versión básica | Guía de usuario y documentación de desarrollador |
 | 🚀 Fase del Proyecto | Desarrollo temprano | Contribuciones y retroalimentación bienvenidas |
@@ -88,7 +88,10 @@ Este proyecto organiza las habilidades de IA en las siguientes categorías, prop
 - **Materiales Educativos**: Diseño de cursos y materiales educativos
 - **Guías de Aprendizaje**: Plantillas de rutas de aprendizaje y tutoriales
 
-*Nota: Otras categorías (Análisis, Investigación, Entretenimiento) están en planificación. Contribuciones bienvenidas.*
+### 📊 Investigación y Análisis
+- **Habilidad de Datos X/Twitter**: Buscar tweets, consultar usuarios, exportar seguidores, monitorear cuentas y usar flujos MCP o SDK con Xquik
+
+*Nota: Entretenimiento y otras categorías están en planificación. Contribuciones bienvenidas.*
 
 ## 🚀 Empezar
 

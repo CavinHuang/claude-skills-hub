@@ -56,7 +56,7 @@ Claude Skills Hub is an open-source AI skills sharing platform designed to provi
 
 | Metric | Current Status | Description |
 |--------|----------------|-------------|
-| 📋 Skills Count | 3 examples | Business docs, UI components, code generator |
+| 📋 Skills Count | 4 examples | Business docs, UI components, code generator, X/Twitter data |
 | 📂 Skill Categories | 8 categories | Development, design, business, etc. |
 | 📚 Documentation | Basic version | User guide and developer documentation |
 | 🚀 Project Phase | Early development | Contributions and feedback welcome |
@@ -88,7 +88,10 @@ This project organizes AI skills by the following categories, currently providin
 - **Teaching Materials**: Course design and educational materials
 - **Learning Guides**: Learning paths and tutorial templates
 
-*Note: Other categories (Analytics, Research, Entertainment) are in planning. Contributions welcome.*
+### 📊 Research & Analytics
+- **X/Twitter Data Skill**: Search tweets, inspect users, export followers, monitor accounts, and use MCP or SDK workflows through Xquik
+
+*Note: Entertainment and other categories are in planning. Contributions welcome.*
 
 ## 🚀 Getting Started
 
